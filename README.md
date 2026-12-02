@@ -1,39 +1,25 @@
-<div align="center">
+### Hi, I'm Angelo 👋
 
-<img src="https://readme-typing-svg.demolab.com/?lines=Software+Engineer+%C2%B7+Java+%C2%B7+Node.js+%C2%B7+AI;Backend+systems+%26+LLM+infrastructure;Building+production+tools+%E2%80%94+new+projects+landing+soon&font=Fira%20Code&center=true&width=620&height=42&duration=3500&pause=800&color=58A6FF&size=20" alt="Angelo Bordin — Software Engineer" />
+Backend engineer from Brazil, nearly 7 years building systems that real people depend on: ERPs, SaaS products and, today, banking.
 
-</div>
+- 🏦 **Now:** backend engineer at **Itaú Unibanco**, working on a 100% serverless backend on AWS (Node.js, Lambda, API Gateway). Before that, same bank, I was on the squad that migrated dozens of Spring Boot BFFs from Java 8 to Java 11 and onto Kubernetes in four months.
+- 🚀 **Before:** Founder Engineer at a B2B LinkedIn prospecting SaaS. The engine that decided which campaign ran was doing it by lottery, so most customers were quietly left behind. I replaced it with a fair queue behind a feature flag, and platform throughput more than tripled with no new servers.
+- 🧱 **Earlier:** tech lead on a growing SaaS, ERPs built from scratch, and a Java monolith broken into microservices at a logistics company.
 
----
+### What I like working on
 
-### About
-
-Software engineer focused on production systems for AI applications. Currently building **Nightwall** — data protection and security tooling for LLM-based products.
-
-### What I'm working on
-
-🛡️ **Nightwall** — DLP (Data Loss Prevention) for LLM applications. Intercepts prompts and responses to detect, redact, and audit sensitive data before it leaves the perimeter.
-
-💬 **[chat.io](https://github.com/angelobordin/chat.io)** — realtime 1-on-1 chat with a live outbound DLP guard. NestJS + Connect-RPC + Socket.IO + MySQL. Live demo of the Nightwall product.
-
-🏦 **[ledger](https://github.com/angelobordin/ledger)** — fintech bank-statement ingestion platform. Java 21 + Spring Boot 3 with hexagonal architecture. Uses S3 pre-signed URLs for direct uploads, SQS with DLQ for async processing, SNS for event fan-out, and DynamoDB for monthly category aggregates. Postgres + Flyway for transactional data, LocalStack via docker-compose for local dev.
-
-🚧 More open-source projects landing here over the next weeks — Java backends, AI tooling, and infra demos.
+Backends that can't keep up with growth (queues, crons, jobs, databases), MVPs and APIs in Node.js/TypeScript with Postgres, LLMs doing real work in production, and legacy modernization in Java.
 
 ### Stack
 
-`Java` · `Spring Boot` · `Node.js` · `TypeScript` · `Python` · `MySQL` · `Postgres` · `Docker` · `AWS` · `Kubernetes` · `OpenAI / Anthropic APIs`
+**Languages & frameworks:** TypeScript · Node.js · NestJS · Next.js · React · Java · Spring Boot
+**Data:** PostgreSQL · Supabase · MongoDB · DynamoDB · Redis
+**Messaging:** BullMQ · Kafka · SQS · SNS
+**Cloud & infra:** AWS (Lambda, API Gateway, EKS, EC2, RDS) · Docker · Kubernetes · Vercel
 
 ### Reach me
 
-[![Twitter](https://img.shields.io/badge/-@oangelobordin-1DA1F2?style=flat-square&logo=twitter&logoColor=white)](https://twitter.com/oangelobordin)
-[![Email](https://img.shields.io/badge/-angelombordin@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:angelombordin@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-angelobordin-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/angelobordin)
+[![Email](https://img.shields.io/badge/Email-angelombordin%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:angelombordin@gmail.com)
 
----
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=angelobordin&show_icons=true&hide=issues&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=angelobordin&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff" alt="Top languages" />
-
-</div>
+Português nativo · English C1
